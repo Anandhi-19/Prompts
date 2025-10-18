@@ -1,0 +1,7 @@
+{
+  "name": "Aspvion AI Prompt Crafter",
+  "description": "An AI-powered application to help users craft and refine high-quality prompts for various AI models, featuring different complexity levels and a sleek, futuristic user interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
